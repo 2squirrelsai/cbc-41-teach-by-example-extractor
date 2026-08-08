@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Teach-By-Example</title><link rel="stylesheet" href="panel.css"></head>
+<body>
+  <h1>Teach-By-Example</h1>
+  <p id="hint">Highlight one item on the page. That's the whole setup.</p>
+
+  <section aria-labelledby="h-cols"><h2 id="h-cols">Columns</h2><ul id="columns"></ul>
+    <details><summary>Inconsistent fields</summary><ul id="inconsistent"></ul></details>
+  </section>
+
+  <section aria-labelledby="h-stop">
+    <h2 id="h-stop">Stop when…</h2>
+    <input id="condition" placeholder="until I have 50 that are in stock">
+    <!-- Shown compiled, in plain form, and approved before the run. Not paraphrased. -->
+    <output id="compiled"></output>
+    <p id="bounds"></p>
+  </section>
+
+  <section aria-labelledby="h-rows"><h2 id="h-rows">Rows</h2><table id="rows"></table></section>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

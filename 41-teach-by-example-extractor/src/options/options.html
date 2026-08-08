@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Teach-By-Example — settings</title></head>
+<body>
+  <h1>Settings</h1>
+  <fieldset>
+    <legend>How it treats websites</legend>
+    <p>Runs wait at least 1.5 seconds between pages, stop at 100 pages, respect
+       <code>robots.txt</code> for pages they navigate to, and stop entirely on a
+       rate-limit response. <strong>None of these can be turned off.</strong></p>
+    <p>It never touches a login form, a CAPTCHA, or anything behind an access control, and
+       there are no scheduled or background runs — every run is one you start and can
+       watch.</p>
+  </fieldset>
+  <fieldset>
+    <legend>Saved patterns</legend>
+    <ul id="patterns"></ul>
+  </fieldset>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

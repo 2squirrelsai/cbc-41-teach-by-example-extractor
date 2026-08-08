@@ -1,0 +1,2 @@
+tr[data-verified="false"] { outline: 2px dashed currentColor; }
+tr[data-verified="false"] td::after { content: attr(data-reason); font-size: 11px; opacity: .8; }
